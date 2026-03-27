@@ -7,6 +7,16 @@
     padding: 3px;
 }
 
+img{
+    width: 150px;
+    height: 100px;
+}
+
+#count-dynamic{
+    width: 400px;
+    height: 80px;
+}
+
 .interactions {
     display: flex;
     gap: 5px;

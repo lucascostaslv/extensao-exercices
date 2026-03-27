@@ -8,6 +8,7 @@
 </head>
 <body>
     <h3>Atividade 03 - Javascript</h3>
+
     <div class="count-click container">
         <h4>Contador de Cliques</h4>
         <div class="interactions">
@@ -17,6 +18,7 @@
             <p id="click-count-result"></p>
         </div>
     </div>
+
     <div class="dynamic-text container">
         <h4>Adicionar Texto Dinâmicamente</h4>
         <div class="interactions">
@@ -25,18 +27,34 @@
         </div>
         <p id="dynamic-text-result"></p>
     </div>
+
     <div class="count-char container">
         <h4>Contador de Caracteres</h4>
         <div class="interactions">
-            <input type="text" name="" id="count-dynamic">
+            <textarea name="" id="count-dynamic"></textarea>
             <p>Caracteres:</p>
             <p id="count-dynamic-result"></p>
         </div>
     </div>
+
     <div class="add-itens container">
         <h4>Adicionar Elementos</h4>
+        <div class="interactions">
+            <select id="select-elements">
+                <option value="">Selecione um elemento</option>
+                <option value="ol">Lista Ordenada</option>
+                <option value="ul">Lista não Ordenada</option>
+                <option value="img">Imagem</option>
+                <option value="textarea">Bloco de Texto</option>
+                <option value="h1">Título</option>
+            </select>
+            <button id="generate-item">Gerar</button>
+        </div>
+        <div id="container-result"></div>
     </div>
+
     <button id="reset-button">Reset</button>
+
     <script src="script.js"></script>
 </body>
 </html>

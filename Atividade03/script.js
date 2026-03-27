@@ -8,8 +8,14 @@ const resetButton = document.querySelector("#reset-button");
 //Será usada para redefinir no futuro
 function startEvents(){
     countClickResult.textContent = 0;
+
     dynamicTextResult.textContent = "";
-    inputDynamicCount = "";
+    
+    dynamicCountResult.textContent = "";
+
+    inputDynamicCount.value = "";
+    containerResult.innerHTML = "";
+    inputDynamicText.value = "";
 }
 
 // Exercicio 01
@@ -58,9 +64,41 @@ inputDynamicCount.addEventListener("input", function() {
     dynamicCountResult.textContent = inputDynamicCount.value.length;
 });
 
+//Exercicio 04
+const selectedItem = document.getElementById("select-elements");
+const containerResult = document.getElementById("container-result");
+const generateItemButton = document.getElementById("generate-item");
+
+generateItemButton.onclick = function(){
+    const generatedElement = document.createElement(selectedItem.value)
+
+    if(selectedItem.value == "ul" || selectedItem.value == "ol"){
+        for(let i=0;i<5;i++){
+            let item = document.createElement("li");
+            item.textContent = "Item" + i;
+
+            generatedElement.appendChild(item);
+        }
+    }
+
+    if(selectedItem.value == "img"){
+        generatedElement.src = "https://sabores-new.s3.amazonaws.com/public/2025/01/COXINHA-scaled.jpg";
+    }
+
+    if(selectedItem.value == "h1"){
+        generatedElement.textContent = "Título Insano";
+    }
+
+    if(containerResult.children.length > 0)
+        containerResult.innerHTML = "";
+
+    containerResult.appendChild(generatedElement);
+}
+
+
 //Exercício 05
 resetButton.onclick = function(){
-    window.alert("Clicado");
+    window.alert("Resetado.");
     startEvents();
 }
 
